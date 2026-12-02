@@ -1,5 +1,31 @@
-   <!DOCTYPE html>
-   <html>
-   <head><meta charset="utf-8"><title>Out of Focus</title></head>
-   <body><h1>Out of Focus</h1><p>Coming soon.</p></body>
-   </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Out of Focus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Out of Focus</h1>
+    <p id="hint">Hover over (or tap) the highlighted blurry object and say what you think it is.</p>
+  </header>
+
+  <main>
+    <h2 id="scene-title"></h2>
+    <div id="stage"></div>
+  </main>
+
+  <div id="menu" class="hidden"></div>
+
+  <section id="end" class="hidden">
+    <h2>Your memory, replayed</h2>
+    <p id="summary"></p>
+    <ul id="log"></ul>
+    <button id="restart">Play again</button>
+  </section>
+
+  <script src="game.js"></script>
+</body>
+</html>
